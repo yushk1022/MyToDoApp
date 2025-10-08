@@ -1,0 +1,16 @@
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\bin\Debug\net8.0-windows\MyToDoApp.exe
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\bin\Debug\net8.0-windows\MyToDoApp.deps.json
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\bin\Debug\net8.0-windows\MyToDoApp.runtimeconfig.json
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\bin\Debug\net8.0-windows\MyToDoApp.dll
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\bin\Debug\net8.0-windows\MyToDoApp.pdb
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.Form1.resources
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.csproj.GenerateResource.cache
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.AssemblyInfoInputs.cache
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.AssemblyInfo.cs
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.csproj.CoreCompileInputs.cache
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.dll
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\refint\MyToDoApp.dll
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.pdb
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\MyToDoApp.genruntimeconfig.cache
+C:\Users\PIYUSH SINGH\source\repos\MyToDoApp\MyToDoApp\obj\Debug\net8.0-windows\ref\MyToDoApp.dll
